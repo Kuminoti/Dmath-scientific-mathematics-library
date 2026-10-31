@@ -1,7 +1,7 @@
 #include"../include/Types/logger.hpp"
 
 
-double DEBUG::LOGGER::getMilliseconds(){
+double Dmath::LOGGER::getMilliseconds(){
     auto now = std::chrono::system_clock::now();
     std::chrono::duration<double, std::milli> elapsedMilliseconds = now - start;
     return elapsedMilliseconds.count();
@@ -9,24 +9,24 @@ double DEBUG::LOGGER::getMilliseconds(){
 
 
 
-DEBUG::LOGGER::LOGGER(std::string ProjectName){
+Dmath::LOGGER::LOGGER(std::string ProjectName){
     this->logFile = false;
-    std::string firstString = "Project " + ProjectName + " Debug information\n\n"; 
+    std::string firstString = "Project " + ProjectName + " Dmath information\n\n"; 
     this->currentInformation +=firstString;
     start = std::chrono::system_clock::now();
 }
 
 
-DEBUG::LOGGER::LOGGER(std::string ProjectName, std::string file){
+Dmath::LOGGER::LOGGER(std::string ProjectName, std::string file){
     this->logFile = true;
     this->filePath = file;
-    std::string firstString = "Project " + ProjectName + " Debug information\n\n"; 
+    std::string firstString = "Project " + ProjectName + " Dmath information\n\n"; 
     this->currentInformation +=firstString;
     start = std::chrono::system_clock::now();
 }
 
 
-DEBUG::LOGGER::~LOGGER(){
+Dmath::LOGGER::~LOGGER(){
         std::string Info = "Number of Warnings: " + std::to_string(this->numberOfWarnings) + "\nNumber of Errors: " + std::to_string(numberOfErrors) + "\nTotal execution time: " + std::to_string(getMilliseconds());
         this->currentInformation += Info;
         if(logFile){
@@ -37,12 +37,12 @@ DEBUG::LOGGER::~LOGGER(){
         std::cout << this->currentInformation;
     }
 
-void DEBUG::LOGGER::operator<<(const std::string& info){
+void Dmath::LOGGER::operator<<(const std::string& info){
     this->LOG(info);
 }
 
 
-void DEBUG::LOGGER::LOG(const std::string& info, const char* FILE, int LINE){
+void Dmath::LOGGER::LOG(const std::string& info, const char* FILE, int LINE){
     std::string fileName = FILE; 
     std::string LineNumber = std::to_string(LINE);
     std::string logString = "File: " + fileName + " | Line: " + LineNumber + " | Info: " + info + "\n";
@@ -55,7 +55,7 @@ void DEBUG::LOGGER::LOG(const std::string& info, const char* FILE, int LINE){
 }
 
 
-void DEBUG::LOGGER::LOG(const std::string& info){
+void Dmath::LOGGER::LOG(const std::string& info){
         
     std::string logString = "Info:\n " + info + "\n";
     std::cout << logString;
@@ -68,14 +68,14 @@ void DEBUG::LOGGER::LOG(const std::string& info){
 
 
 
-void DEBUG::LOGGER::WARN(std::string warning){
+void Dmath::LOGGER::WARN(std::string warning){
     std::string warn = "Warning: " + warning + "!\n";
     this->currentInformation += warn;
     this->numberOfWarnings++;
 }
 
 
-void DEBUG::LOGGER::Error(int err, std::string errorMessage){
+void Dmath::LOGGER::Error(int err, std::string errorMessage){
     std::string error = "Error: " + errorMessage + "\n\tERROR-CODE: " + std::to_string(err) + "\n";
     std::cout << error << std::endl;
     this->currentInformation += error;
@@ -83,6 +83,6 @@ void DEBUG::LOGGER::Error(int err, std::string errorMessage){
 }
 
 
-void DEBUG::LOGGER::addText(std::string info){
+void Dmath::LOGGER::addText(std::string info){
     this->currentInformation += info + "\n";
 }

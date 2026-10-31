@@ -9,21 +9,9 @@
 #include<string>
 
 
-#include<windows.h>
 
-
-#ifdef BUILD_DLL
-
-    #define SHARED_LIB  __declspec(dllexport)
-
-#else 
-
-    #define SHARED_LIB  __declspec(dllimport)
-
-#endif
-
-namespace DEBUG{
- class SHARED_LIB LOGGER{
+NAMESPACESTART
+ class  LOGGER{
 private: //Private members
 
     bool logFile = false;
@@ -69,6 +57,6 @@ public:
     void addText(std::string info);
 
 };
-}
 
+NAMESPACEEND
 #endif

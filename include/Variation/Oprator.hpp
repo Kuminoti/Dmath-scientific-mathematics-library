@@ -81,7 +81,7 @@
      * the funtion graph and the x Achsis.
      * numericly the integral is calculated by summing up infinitesimal surface elements
     */
-    SHARED_LIB Dmath::Scalar IntegralOperator(Dmath::Parameters param, Dmath::SingleVarFunction func);
+     Dmath::Scalar IntegralOperator(Dmath::Parameters param, Dmath::SingleVarFunction func);
 
 
     // The loop integral of the second kind is defined as followed:
@@ -89,7 +89,7 @@
   // expanded the Integral can be defined as:
   // ∫ V(K(t))  k'(t) dt 
 
-    SHARED_LIB Dmath::Scalar loopIntegralSecondKind2D(Dmath::Parameters params, Dmath::SingleVectorFunction curve, Dmath::DoubleVectorFunction Field);
+     Dmath::Scalar loopIntegralSecondKind2D(Dmath::Parameters params, Dmath::SingleVectorFunction curve, Dmath::DoubleVectorFunction Field);
 
     template<typename Field>
     //Field Template to differentiate between vectorfield and scalarfields
@@ -138,9 +138,9 @@
         return Dmath::roundTo(result,ROUNDING_VALUE);
     }
 
-    SHARED_LIB Dmath::Scalar surfaceOfRotation(Dmath::Parameters params, Dmath::SingleVarFunction func);
+     Dmath::Scalar surfaceOfRotation(Dmath::Parameters params, Dmath::SingleVarFunction func);
 
-    SHARED_LIB Dmath::Scalar volumeOfRotation(Dmath::Parameters params, Dmath::SingleVarFunction func);
+     Dmath::Scalar volumeOfRotation(Dmath::Parameters params, Dmath::SingleVarFunction func);
 
 
   
@@ -164,10 +164,10 @@
      * there are different Sigma functions
      * 
      */
-    SHARED_LIB Dmath::Scalar sumOverS(Dmath::Parameters param, Dmath::SingleVarFunction func);
+     Dmath::Scalar sumOverS(Dmath::Parameters param, Dmath::SingleVarFunction func);
 
 
-    SHARED_LIB Dmath::Vec3D sumOverV(Dmath::Parameters param, Dmath::SingleVectorFunction func);
+     Dmath::Vec3D sumOverV(Dmath::Parameters param, Dmath::SingleVectorFunction func);
 
     #pragma endregion //SumOperators
     

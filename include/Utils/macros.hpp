@@ -152,11 +152,7 @@
         #warning "Compiling for Windows"
         
 
-        #ifdef BUILD_DLL
-            #define SHARED_LIB __declspec(dllexport)
-        #else
-            #define SHARED_LIB __declspec(dllimport)
-        #endif
+      
 
     #elif defined(__linux__)
 

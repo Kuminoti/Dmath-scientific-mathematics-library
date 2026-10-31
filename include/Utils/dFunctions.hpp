@@ -60,10 +60,10 @@ inline constexpr auto currentElement = [](double start, double stepp, size_t i){
 
 
 //Calculates the derivative an a given point
-SHARED_LIB double derivativeAt(Dmath::singleVarFunction func, double point);
+ double derivativeAt(Dmath::singleVarFunction func, double point);
 
 //Calculates all the derivatives in a given range in between given intervalls 
-SHARED_LIB std::vector<Dmath::Scalar> derivativeVector(Dmath::singleVarFunction, double start, double end, double res);
+ std::vector<Dmath::Scalar> derivativeVector(Dmath::singleVarFunction, double start, double end, double res);
 
 
 inline constexpr auto sleep = [](size_t millis) ->void { std::this_thread::sleep_for(std::chrono::milliseconds(millis));};
@@ -72,85 +72,85 @@ inline constexpr auto sleep = [](size_t millis) ->void { std::this_thread::sleep
 inline constexpr auto sleepMicros = [](size_t micros) -> void { std::this_thread::sleep_for(std::chrono::microseconds(micros)); };
 
 
-SHARED_LIB double pyth2(double a, double b);
+ double pyth2(double a, double b);
 
 
-SHARED_LIB double pyth3(double x, double y, double z);
+ double pyth3(double x, double y, double z);
 
-SHARED_LIB double roundTo(double value, int digits);
+ double roundTo(double value, int digits);
 
 
 //Summation Σ
-SHARED_LIB double SigmaAdd(size_t start, size_t end);
+ double SigmaAdd(size_t start, size_t end);
 
 
-SHARED_LIB double sigmaAddFunc(size_t start, size_t end, Dmath::singleVarFunction mainFunc);
+ double sigmaAddFunc(size_t start, size_t end, Dmath::singleVarFunction mainFunc);
 
 //Helper function to calculate the number of total elements 
-SHARED_LIB size_t numberOfElements(Dmath::Parameters params);
+ size_t numberOfElements(Dmath::Parameters params);
 
 //Checks if parameters are correkt
-SHARED_LIB bool checkParams(Dmath::Parameters params);
+ bool checkParams(Dmath::Parameters params);
 
 //Converts Kelvin to °F
-SHARED_LIB double kelvinToCelsius(double Kelvin);
+ double kelvinToCelsius(double Kelvin);
 
 //converts °C to K
-SHARED_LIB double CelsiusToKelvin(double celsius);
+ double CelsiusToKelvin(double celsius);
 
 //Converts °F to °C
-SHARED_LIB double fahrenheitToCelsius(double fahrenheit);
+ double fahrenheitToCelsius(double fahrenheit);
 
 
-SHARED_LIB double celsiusToFahrenheit(double celsius);
+ double celsiusToFahrenheit(double celsius);
 
-SHARED_LIB double milesToKm(double miles);
-SHARED_LIB double kmToMiles(double km);
+ double milesToKm(double miles);
+ double kmToMiles(double km);
 
 // Pfund <-> Kilogramm
-SHARED_LIB double poundsToKg(double pounds);
+ double poundsToKg(double pounds);
 
-SHARED_LIB double kgToPounds(double kg);
+ double kgToPounds(double kg);
 
 // Bar <-> PSI
-SHARED_LIB double barToPsi(double bar);
+ double barToPsi(double bar);
 
-SHARED_LIB double psiToBar(double psi);
-
-
-
-SHARED_LIB double radiansToDegrees(double radiants);
-
-SHARED_LIB double degreesToRadians(double degrees);
+ double psiToBar(double psi);
 
 
-SHARED_LIB std::string getCurrentDate();
 
-SHARED_LIB double fDotProduct(Dmath::sVec2f vecOne, Dmath::sVec2f);
+ double radiansToDegrees(double radiants);
 
-SHARED_LIB size_t iDotProduct(Dmath::sVec2i vecOne, Dmath::sVec2i vecTwo);
+ double degreesToRadians(double degrees);
 
-SHARED_LIB double fDotProduct(Dmath::sVec3f vecOne, Dmath::sVec3f vecTwo);
+
+ std::string getCurrentDate();
+
+ double fDotProduct(Dmath::sVec2f vecOne, Dmath::sVec2f);
+
+ size_t iDotProduct(Dmath::sVec2i vecOne, Dmath::sVec2i vecTwo);
+
+ double fDotProduct(Dmath::sVec3f vecOne, Dmath::sVec3f vecTwo);
 
 //Warning can lead to overflow!
-SHARED_LIB size_t binomialCoefficient(size_t n, size_t k);
+ size_t binomialCoefficient(size_t n, size_t k);
 
-SHARED_LIB double gammaFunction(double x);
+ double gammaFunction(double x);
 
-SHARED_LIB double psiFunction(double x);
+ double psiFunction(double x);
 
-SHARED_LIB double average(std::vector<double> input);
+ double average(std::vector<double> input);
 
 // this functions will return a function object
-SHARED_LIB double lorenzFactor(double v);
+ double lorenzFactor(double v);
 
 
 
 //The digit Sum of a number is the sum of the individual digits of the number
-SHARED_LIB int digitSum(int number);
+ int digitSum(int number);
 
 // Function: Random Number Generator
-SHARED_LIB size_t randomNumber(size_t min, size_t max);
+ size_t randomNumber(size_t min, size_t max);
 
 NAMESPACEEND
 

@@ -187,7 +187,7 @@ public:
 #pragma region Function
 
 
-class SHARED_LIB Function{
+class  Function{
 
   private: // Private members:
     std::shared_ptr<FunctionBase> funcBase;
@@ -256,7 +256,7 @@ class SHARED_LIB Function{
 
 #pragma region SINGLE
 
-class SHARED_LIB SingleVarFunction {
+class  SingleVarFunction {
 
 private: //Private members:
 
@@ -450,7 +450,7 @@ public: //Public constructors
 
 #pragma region DOUBLE
 
-class SHARED_LIB DoubleVarFunction {
+class  DoubleVarFunction {
 private:
     std::shared_ptr<FunctionBase> funcBase; // Smart pointer for the function
    
@@ -544,7 +544,7 @@ public: //helper methods
 
 #pragma region TRIPPLE
 
-class SHARED_LIB TripleVarFunction{
+class  TripleVarFunction{
 private:
     std::shared_ptr<FunctionBase> funcBase;
      double dx = 0.0000001;

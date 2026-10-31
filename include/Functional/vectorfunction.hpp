@@ -27,7 +27,7 @@ NAMESPACESTART
 
 #pragma region Single
 
-class SHARED_LIB SingleVectorFunction{
+class SingleVectorFunction{
 
 private: //Private Members
 
@@ -85,7 +85,7 @@ public: //Public constructors
 #pragma endregion //single 
 
 #pragma region Double
-class SHARED_LIB DoubleVectorFunction{
+class  DoubleVectorFunction{
 private:
     Dmath::DoubleVarFunction xOfUV;
     Dmath::DoubleVarFunction yOfUV;
@@ -151,7 +151,7 @@ public:
 
 #pragma region Triple
 
-class SHARED_LIB TripleVectorFunction{
+class  TripleVectorFunction{
   private:
     Dmath::TripleVarFunction xOfUVW;
     Dmath::TripleVarFunction yOfUVW;
